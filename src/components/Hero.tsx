@@ -36,7 +36,7 @@ function RightImage() {
 
 export default function Hero() {
   return (
-    <header className="text-white mt-16 flex items-center justify-between flex-wrap gap-20">
+    <header className="text-white flex items-center justify-between flex-wrap gap-20">
       <Text />
       <RightImage />
     </header>
