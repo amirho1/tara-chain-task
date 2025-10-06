@@ -1,6 +1,9 @@
-import { Button } from "@/components/ui/button";
-import { ChevronRight } from "lucide-react";
+import Hero from "@/components/Hero";
 
 export default function Home() {
-  return <div className=""></div>;
+  return (
+    <div>
+      <Hero />
+    </div>
+  );
 }

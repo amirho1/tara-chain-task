@@ -23,7 +23,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={cn(roboto.className)}>
         <Navbar />
-        {children}
+        <main className="w-10/12 m-auto">{children}</main>
       </body>
     </html>
   );
