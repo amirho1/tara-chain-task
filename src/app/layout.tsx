@@ -3,6 +3,7 @@ import { Roboto } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { cn } from "@/lib/utils";
+import Providers from "./providers";
 
 const roboto = Roboto({
   subsets: ["latin"], // Specify the character subsets you need
@@ -23,7 +24,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={cn(roboto.className)}>
         <Navbar />
-        <main className="w-10/12 m-auto">{children}</main>
+
+        <main className="w-10/12 m-auto">
+          <Providers>{children}</Providers>
+        </main>
       </body>
     </html>
   );
