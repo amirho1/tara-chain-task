@@ -22,10 +22,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={cn(roboto.className)}>
+      <body
+        className={cn(
+          roboto.className,
+          "bg-no-repeat bg-top bg-cover bg-[url(/homeBackground.webp)]"
+        )}
+        style={{
+          backgroundSize: "100% 1200px",
+          height: "100%",
+        }}
+      >
         <Navbar />
 
-        <main className="w-10/12 m-auto">
+        <main className="w-10/12 m-auto relative min-h-screen pb-30">
           <Providers>{children}</Providers>
         </main>
       </body>
