@@ -3,7 +3,8 @@ import { Roboto } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { cn } from "@/lib/utils";
-import Providers from "./providers";
+import Providers from "../providers/providers";
+import { WagmiProviders } from "@/providers/wagmiProvider";
 
 const roboto = Roboto({
   subsets: ["latin"], // Specify the character subsets you need
@@ -22,22 +23,24 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={cn(
-          roboto.className,
-          "bg-no-repeat bg-top bg-cover bg-[url(/homeBackground.webp)]"
-        )}
-        style={{
-          backgroundSize: "100% 1200px",
-          height: "100%",
-        }}
-      >
-        <Navbar />
+      <WagmiProviders>
+        <body
+          className={cn(
+            roboto.className,
+            "bg-no-repeat bg-top bg-cover bg-[url(/homeBackground.webp)]"
+          )}
+          style={{
+            backgroundSize: "100% 1200px",
+            height: "100%",
+          }}
+        >
+          <Navbar />
 
-        <main className="w-10/12 m-auto relative min-h-screen pb-30">
-          <Providers>{children}</Providers>
-        </main>
-      </body>
+          <main className="w-10/12 m-auto relative min-h-screen pb-30">
+            <Providers>{children}</Providers>
+          </main>
+        </body>
+      </WagmiProviders>
     </html>
   );
 }

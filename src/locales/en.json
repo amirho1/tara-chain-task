@@ -1,5 +1,7 @@
 {
   "connectWallet": "Connect Wallet",
   "topTrendingTokens": "Top 10 Trending Tokens",
-  "buyTokens": "Buy Tokens"
+  "buyTokens": "Buy Tokens",
+  "currentBNBBalance": "Current BNB Balance",
+  "signOut": "Sign Out"
 }
